@@ -1,0 +1,8 @@
+{
+  "spec": "./openapi.yaml",
+  "base_url": "https://crud-app.loca.lt",
+  "headers": {},
+  "tunnel_mode": true,
+  "tunnel_port": 3000,
+  "tunnel_subdomain": "crud-app"
+}
